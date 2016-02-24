@@ -1,1 +1,1 @@
-Welcome to the GitHubExtension wiki!
+Welcome to the [[GitHub Extension]] wiki!
